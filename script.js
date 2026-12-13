@@ -1,6 +1,7 @@
 let library = [];
 const container = document.querySelector(".container");
 const startButton = document.querySelector(".add");
+const submitButton = document.querySelector(".submit");
 
 function Book(author, title, pages, read, notes) {
     this.author = author;
@@ -44,6 +45,18 @@ function displayLibrary() {
 startButton.addEventListener("click", function() {
     let form = document.querySelector("form");
     form.classList.add("visible");
+});
+
+submitButton.addEventListener("click", function() {
+    event.preventDefault();
+    let title = document.getElementById("titleInput").value;
+    let author = document.getElementById("authorInput").value;
+    let page = document.getElementById("pagesInput").value;
+    let read = document.querySelector('input[name="hasRead"]:checked').id;
+    let notes = document.getElementById("notesInput").value;
+    makeNewBook(author, title, page, read, notes);
+    displayLibrary();
+    form.classList.remove("visible");
 });
 
 //Test cases

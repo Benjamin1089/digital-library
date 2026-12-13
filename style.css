@@ -12,6 +12,10 @@ body {
     padding-right: 32px;
 }
 
+.submit {
+    background-color: green;
+}
+
 form {
     flex-direction: column;
     display: none;
