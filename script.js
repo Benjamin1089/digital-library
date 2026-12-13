@@ -34,6 +34,16 @@ function displayLibrary() {
         let remove = document.createElement("button");
         remove.textContent = "Delete Book";
         remove.classList.add("deleteButton");
+        remove.setAttribute("data-id", `${library[i].id}`);
+
+        remove.addEventListener("click", function() {
+            for(let i=0; i<library.length; i++) {
+                if(library[i].id == remove.dataset.id) {
+                    container.removeChild(remove.parentElement);
+                }
+            }
+        });
+
         card.appendChild(title);
         card.appendChild(author);
         card.appendChild(pages);
