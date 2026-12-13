@@ -31,6 +31,12 @@ function displayLibrary() {
         read.textContent = `${library[i].read}`;
         let notes = document.createElement("p");
         notes.textContent = `${library[i].notes}`;
+
+        let changeRead = document.createElement("button");
+        changeRead.classList.add("changeButton");
+        changeRead.textContent = "Change Read Status";
+        changeRead.setAttribute("data-id", `${library[i].id}`);
+
         let remove = document.createElement("button");
         remove.textContent = "Delete Book";
         remove.classList.add("deleteButton");
@@ -50,6 +56,7 @@ function displayLibrary() {
         card.appendChild(pages);
         card.appendChild(read);
         card.appendChild(notes);
+        card.appendChild(changeRead);
         card.appendChild(remove);
         card.classList.add("card");
         container.appendChild(card);

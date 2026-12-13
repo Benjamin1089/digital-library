@@ -49,6 +49,16 @@ form > * {
     display: flex;
 }
 
+.changeButton {
+    background-color: tan;
+    border-radius: 8px;
+    padding-left: 16px;
+    padding-right: 16px;
+    padding-top: 4px;
+    padding-bottom: 4px;
+    margin-bottom: 4px;
+}
+
 .deleteButton {
     background-color: red;
     border-radius: 8px;
