@@ -1,5 +1,6 @@
 let library = [];
 const container = document.querySelector(".container");
+const startButton = document.querySelector(".add");
 
 function Book(author, title, pages, read, notes) {
     this.author = author;
@@ -39,6 +40,11 @@ function displayLibrary() {
         container.appendChild(card);
     }
 }
+
+startButton.addEventListener("click", function() {
+    let form = document.querySelector("form");
+    form.classList.add("visible");
+});
 
 //Test cases
 makeNewBook("Jimmy", "Jimmytale", "15", "Not Read", "Undertale Ripoff");
