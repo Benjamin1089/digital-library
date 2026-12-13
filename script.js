@@ -37,6 +37,19 @@ function displayLibrary() {
         changeRead.textContent = "Change Read Status";
         changeRead.setAttribute("data-id", `${library[i].id}`);
 
+        changeRead.addEventListener("click", function() {
+            for(let i=0; i<library.length; i++) {
+                if(library[i].id == changeRead.dataset.id) {
+                    if(library[i].read == "Read") {
+                        library[i].read = "Not Read";
+                    } else {
+                        library[i].read = "Read";
+                    }
+                }
+            }
+            displayLibrary();
+        });
+
         let remove = document.createElement("button");
         remove.textContent = "Delete Book";
         remove.classList.add("deleteButton");
