@@ -31,11 +31,15 @@ function displayLibrary() {
         read.textContent = `${library[i].read}`;
         let notes = document.createElement("p");
         notes.textContent = `${library[i].notes}`;
+        let remove = document.createElement("button");
+        remove.textContent = "Delete Book";
+        remove.classList.add("deleteButton");
         card.appendChild(title);
         card.appendChild(author);
         card.appendChild(pages);
         card.appendChild(read);
         card.appendChild(notes);
+        card.appendChild(remove);
         card.classList.add("card");
         container.appendChild(card);
     }

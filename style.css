@@ -48,3 +48,12 @@ form > * {
 .visible {
     display: flex;
 }
+
+.deleteButton {
+    background-color: red;
+    border-radius: 8px;
+    padding-left: 16px;
+    padding-right: 16px;
+    padding-top: 4px;
+    padding-bottom: 4px;
+}
