@@ -15,11 +15,11 @@ body {
 form {
     display: flex;
     flex-direction: column;
+    display: none;
 }
 
 form > * {
     margin: 8px;
-    display: none;
 }
 
 .container {
