@@ -37,7 +37,6 @@ function displayLibrary() {
         card.appendChild(read);
         card.appendChild(notes);
         card.classList.add("card");
-        console.log(container);
         container.appendChild(card);
     }
 }
@@ -56,6 +55,7 @@ submitButton.addEventListener("click", function() {
     let notes = document.getElementById("notesInput").value;
     makeNewBook(author, title, page, read, notes);
     displayLibrary();
+    let form = document.querySelector("form");
     form.classList.remove("visible");
 });
 
