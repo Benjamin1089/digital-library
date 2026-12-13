@@ -18,8 +18,8 @@ function makeNewBook(author, title, pages, read, notes) {
 }
 
 function displayLibrary() {
+    container.replaceChildren();
     for(let i=0; i<library.length; i++) {
-        console.log("LOOPED BOOK");
         let card = document.createElement("div");
         let title = document.createElement("p")
         title.textContent = `${library[i].title}`;
