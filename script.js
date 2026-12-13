@@ -93,9 +93,3 @@ submitButton.addEventListener("click", function() {
     let form = document.querySelector("form");
     form.classList.remove("visible");
 });
-
-//Test cases
-makeNewBook("Jimmy", "Jimmytale", "15", "Not Read", "Undertale Ripoff");
-makeNewBook("Toby", "Undertale", "600", "Not Read", "A Video Game");
-makeNewBook("Mojang", "Minecraft", "9999999", "Read", "Endless Possibilities");
-displayLibrary();
