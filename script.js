@@ -40,6 +40,7 @@ function displayLibrary() {
             for(let i=0; i<library.length; i++) {
                 if(library[i].id == remove.dataset.id) {
                     container.removeChild(remove.parentElement);
+                    library.splice(i, 1);
                 }
             }
         });
