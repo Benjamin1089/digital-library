@@ -1,8 +1,22 @@
+body {
+    display: flex;
+}
+
+.sidebar {
+    background-color: rgb(0, 150, 200);
+}
+
+.add {
+    margin: 32px;
+    padding-left: 32px;
+    padding-right: 32px;
+}
+
 .container {
     width: 100vw;
     height: 100vh;
     display: grid;
-    grid-template: repeat(auto-fill, 48ch) / repeat(auto-fill, 72ch);
+    grid-template: repeat(auto-fill, 48ch) / repeat(auto-fill, 48ch);
     gap: 15px 15px;
 }
 
