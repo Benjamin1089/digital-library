@@ -12,6 +12,16 @@ body {
     padding-right: 32px;
 }
 
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+form > * {
+    margin: 8px;
+    display: none;
+}
+
 .container {
     width: 100vw;
     height: 100vh;
